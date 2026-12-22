@@ -1,0 +1,88 @@
+TH1 : Chỉ nhập tên 
+Vũ Khánh An
+Trịnh Tuấn Thành
+Nguyễn Ngọc Duy
+Nguyễn Tuấn Anh
+Nguyễn Thị Lệ Quyên
+Michael Jackson
+Michael Olise
+Ricky Vũ
+Michale An
+Vũ Khánh Huyền
+
+Kết quả m1 : 
+Tên gần gốc nhất: Vũ Khánh Huyền với hệ số 0.8454
+Tên gần thứ 2: Nguyễn Tuấn Anh với hệ số 0.4215
+Tên gần thứ 3: Trịnh Tuấn Thành với hệ số 0.4197
+
+Kết quả m2 : 
+Tên gần gốc nhất: Vũ Khánh Huyền với hệ số 0.8830
+Tên gần thứ 2: Nguyễn Tuấn Anh với hệ số 0.8772
+Tên gần thứ 3: Nguyễn Ngọc Duy với hệ số 0.7739
+
+Câu hỏi đặt ra : Trong không gian embedding của model, tên nào có vector gần vector của tên gốc nhất?
+Không phải là : Tên nào có nhiều ký tự giống tên gốc nhất / Tên người nào có khả năng là cùng một người
+
+TH2 : Nhập câu tiếng việt mix từ tiếng anh
+Tôi đánh rơi card
+Con chó đang sủa kia
+Sao không thấy học bài
+Hướng dẫn tìm thẻ bị mất
+
+Kết quả m1 : 
+Tên gần gốc nhất: Con chó đang sủa kia với hệ số 0.3844
+Tên gần thứ 2: Sao không thấy học bài với hệ số 0.3309
+Tên gần thứ 3: Hướng dẫn tìm thẻ bị mất với hệ số 0.2350
+
+Kết quả m2 : 
+Tên gần gốc nhất: Hướng dẫn tìm thẻ bị mất với hệ số 0.6672
+Tên gần thứ 2: Sao không thấy học bài với hệ số 0.0994
+Tên gần thứ 3: Con chó đang sủa kia với hệ số 0.0524
+
+TH3 : Nhập câu thuần tiếng anh
+My cat is sleeping on the sofa
+The kitten is resting on the couch
+I forgot my password and cannot log in
+The dog is running in the garden
+
+Kết quả m1 : 
+Tên gần gốc nhất: The kitten is resting on the couch với hệ số 0.7067
+Tên gần thứ 2: I forgot my password and cannot log in với hệ số 0.0914
+Tên gần thứ 3: The dog is running in the garden với hệ số 0.0341
+
+Kết quả m2 : 
+Tên gần gốc nhất: The kitten is resting on the couch với hệ số 0.8744
+Tên gần thứ 2: The dog is running in the garden với hệ số -0.0328
+Tên gần thứ 3: I forgot my password and cannot log in với hệ số -0.0441
+
+TH4 : Nhập câu thuần tiếng việt 
+Tôi làm rơi thẻ ngân hàng
+Tôi bị mất thẻ ngân hàng thì phải làm sao
+Hướng dẫn cài lại mật khẩu tài khoản
+Con chó đang chạy trong vườn
+
+Kết quả m1 : 
+Tên gần gốc nhất: Tôi bị mất thẻ ngân hàng thì phải làm sao với hệ số 0.7530
+Tên gần thứ 2: Hướng dẫn cài lại mật khẩu tài khoản với hệ số 0.3275
+Tên gần thứ 3: Con chó đang chạy trong vườn với hệ số 0.2817
+
+Kết quả m2 :
+Tên gần gốc nhất: Tôi bị mất thẻ ngân hàng thì phải làm sao với hệ số 0.8432
+Tên gần thứ 2: Hướng dẫn cài lại mật khẩu tài khoản với hệ số 0.2697
+Tên gần thứ 3: Con chó đang chạy trong vườn với hệ số -0.1144
+
+TH5 : một thuần anh / một thuần việt 
+I lost my bank card and don't know what to do.
+Tôi làm mất thẻ ngân hàng và không biết phải làm gì.
+I forgot my password and cannot log in.
+Con chó đang chạy trong vườn.
+
+Kết quả m1 : 
+Tên gần gốc nhất: I forgot my password and cannot log in. với hệ số 0.4216
+Tên gần thứ 2: Con chó đang chạy trong vườn. với hệ số 0.0862
+Tên gần thứ 3: Tôi làm mất thẻ ngân hàng và không biết phải làm gì. với hệ số 0.0743
+
+Kết quả m2 : 
+Tên gần gốc nhất: Tôi làm mất thẻ ngân hàng và không biết phải làm gì. với hệ số 0.9618
+Tên gần thứ 2: I forgot my password and cannot log in. với hệ số 0.3947
+Tên gần thứ 3: Con chó đang chạy trong vườn. với hệ số -0.1692

@@ -1,0 +1,8 @@
+Sử dụng lệnh Python tạo ra một đoạn code có thể đáp ứng các yêu cầu sau :
+1. Nhập tên của 1 người bất kỳ sau đó tokenize tên 
+2. Chuẩn hóa và tạo embedding vector dùng PCA giảm chiều xuống không gian 3D
+3. Bố trí lên trên không gian 3D có thể thao tác xoay linh hoạt 
+4. Có thể nhập nhiều tên 
+5. Tên được nhập phải có màu khác nhau để phân biệt
+6. Tính cosine similarity để thực hiện so sánh
+7. Sử dụng các model đơn giản
